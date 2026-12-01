@@ -15,6 +15,7 @@ add_subdirectory(XrdEc)
 add_subdirectory(XrdPosix)
 
 add_subdirectory(XrdHttpTests)
+add_subdirectory(XrdHttpS3)
 
 add_subdirectory(XrdHttpTapeApi)
 
